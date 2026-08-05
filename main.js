@@ -22,3 +22,21 @@ user.Name = "Naresh Kumar R S" // it wont change the ccoppied version because we
 delete user.wannabe // it deletes the  property 
 
 console.log(user)
+
+
+
+
+ // object destructuring 
+ const user = {
+     name : "naresh",
+     age : 21 
+     
+     
+     
+ }
+ 
+ const {name : firstName , lastname ="kumar"} = user
+ 
+ // we can change the key property name in this destructing method and asign default value 
+ 
+ console.log(lastname

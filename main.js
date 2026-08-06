@@ -39,4 +39,39 @@ console.log(user)
  
  // we can change the key property name in this destructing method and asign default value 
  
- console.log(lastname
+ console.log(lastname)
+
+
+
+
+
+// object deSTRUCTURING   
+
+
+
+// using rest operator 
+let favcharacters  ;
+
+({favcharacters1 ,...rest} ={
+    favcharacter1 : "tony stark" , 
+    favcharacter2 : "peter parker" 
+} );
+
+console.log(rest) 
+
+// object destructuring in function 
+
+   const student = {
+       name : "naresh kumar ",
+       age : 20 , 
+       location: "asgard"
+   }
+   
+ function fav({name , age , location}) {
+     
+     console.log(` this is ${name} and im ${age} years old ,and im from ${location}`)
+     
+ }
+ 
+ fav(student)
+

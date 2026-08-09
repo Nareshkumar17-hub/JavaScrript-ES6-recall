@@ -156,6 +156,26 @@ Don't use Promises or async/await.*/
  } 
  
  run("tirisha" , ready , meeting)
+
+
+
+ function completed() {
+       console.log("download completed")
+   }
+ 
+ 
+ function  download(download) {
+     console.log("downloading....");
+     setTimeout(download , 5000)
+ } 
+ 
+ 
+ function run(completed) { 
+     download(completed)
+     
+ }
+ 
+ run(completed)
  
   
 

@@ -108,3 +108,57 @@ function executeSomething(after)  {
 executeSomething(response);
 
 
+/*Task 🧠
+
+Build a program that:
+
+Starts with the name "Thirisha".
+Prints Hello, Thirisha.
+Waits 2 seconds.
+Then prints The doctor is ready.
+Waits 3 seconds.
+Then prints Please come inside, Thirisha.
+Use callbacks to control the order.
+Pass "Thirisha" between the functions using parameters.
+Don't use Promises or async/await.*/ 
+
+ 
+ 
+ function ready( name ,  meet) {
+     console.log("docter is ready") ; 
+     setTimeout(() => {
+         
+         meet(name)
+         
+         
+     } , 3000)
+ }   
+ 
+ function meeting(name) {
+     console.log(`please come inside  ,${name} `)
+ }
+ 
+
+ 
+ function greeting(name , inside , meet) {
+     console.log(`hello ,${name}`) ;
+     setTimeout(() => {
+         
+         inside(name ,meet)
+         
+         
+         
+     } , 2000 ,);
+ } 
+ 
+ function run(name , inside  , meet) {
+     greeting(name , inside , meet)
+ } 
+ 
+ run("tirisha" , ready , meeting)
+ 
+  
+
+
+
+

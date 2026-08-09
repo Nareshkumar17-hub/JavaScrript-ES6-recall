@@ -95,3 +95,16 @@ console.log(rest)
 
 setTimeout(greet , 5000)
 
+
+function response() {
+    console.log("waiting for your response...");
+}
+
+function executeSomething(after)  {
+    console.log("what took so long to reply ?") ;
+    setTimeout(after , 1000);
+}
+
+executeSomething(response);
+
+

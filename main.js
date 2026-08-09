@@ -75,3 +75,23 @@ console.log(rest)
  
  fav(student)
 
+
+
+
+
+
+
+  // call back function  
+  
+  //call bback function is a simpley calling a function inside the function...
+  function greet() {
+      
+      console.log(" wellcome")
+      
+      
+} 
+
+
+
+setTimeout(greet , 5000)
+
